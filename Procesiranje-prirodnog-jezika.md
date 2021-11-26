@@ -1,0 +1,1 @@
+Obrada prirodnog jezika je potpodručje računarske nauke, obrade informacija i veštačke inteligencije koje se bavi računarskom obradom, analizom i razumevanjem ljudskih (prirodnih) jezika.
